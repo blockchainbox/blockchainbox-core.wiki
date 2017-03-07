@@ -9,7 +9,14 @@
 - Events
 - Parameters
 
-### Process flow
+### Contract deploy flow
+1. Client 發送 Source code 到 Server 
+2. Server compile 之後存入 RDBS
+3. 發送 Message 至 AWS SQS (Contract Queue)
+4. 解析 AWS SQS (Contract Queue) 的資料，將 Contract deploy 到 Ethereum 內
+5. 等待 Contract 部署完成，發送 Contract Info 至指定的 Webhook
+
+### Transaction processing flow
 1. Client 發送訊息到 Server 端
 2. Server 將 Client 資料存入 RDBS 內
 3. Server 將 RDBS 資料包裝成 Message 發送到 AWS SQS (Transaction Queue) 等待寫入 Ethereum
