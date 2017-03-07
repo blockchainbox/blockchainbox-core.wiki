@@ -4,6 +4,11 @@
 - AWS RDS(RDBS)
 - Ethereum(Blockchain)
 
+### Contract
+- Functions/Methods
+- Events
+- Parameters
+
 ### Process flow
 1. Client 發送訊息到 Server 端
 2. Server 將 Client 資料存入 RDBS 內
