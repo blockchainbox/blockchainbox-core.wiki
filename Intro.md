@@ -1,10 +1,10 @@
 ### Tech stack
-- Node.js(Server)
+- Node.js(Client, Server)
 - AWS SQS(MOM)
 - AWS RDS(RDBS)
 - Ethereum(Blockchain)
 
-### Contract
+### Contract Handler
 - Functions/Methods
 - Events
 - Parameters
