@@ -16,3 +16,6 @@
 9. 透過 transactionHash 去鏈上搜尋是否有發生 Event，並且將資料送至 AWS SQS (Event Queue) 等待查詢鏈上發射的 Event
 10. 解析 AWS SQS (Event Queue) 的資料，存入 RDBS
 11. 將鏈上發生的 Event 發送到指定的 Webhook
+
+### Scheudler
+- 定期去監聽 missing 的 transaction 並且判斷狀態是否重新發送至 Ethereum
