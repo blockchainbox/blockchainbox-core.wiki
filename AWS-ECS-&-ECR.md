@@ -1,7 +1,6 @@
 ### Install aws cli
 
-http://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html
-
+http://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html#awscli-install-osx-homebrew
 
 ```
 aws ecr get-login --region us-east-1
